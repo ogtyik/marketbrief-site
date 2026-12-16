@@ -18,19 +18,19 @@
     },
     {
       "as_of": "2026-12-14",
-      "pct_ma": 49.4,
-      "pct_ma50": 39.0,
-      "pct_ma_chg20": -15.8,
-      "adv": 238,
-      "dec": 556,
-      "ad_line": 3525,
-      "ad_pct20": -8.0,
-      "mcclellan": -49.2,
+      "pct_ma": 49.6,
+      "pct_ma50": 39.2,
+      "pct_ma_chg20": -15.9,
+      "adv": 239,
+      "dec": 555,
+      "ad_line": 3619,
+      "ad_pct20": -7.8,
+      "mcclellan": -48.9,
       "nh": 4,
-      "nl": 24,
+      "nl": 23,
       "n_latest": 786,
-      "market_adv": 1044,
-      "market_dec": 2122
+      "market_adv": 767,
+      "market_dec": 2391
     }
   ]
 }
