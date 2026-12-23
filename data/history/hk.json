@@ -61,6 +61,22 @@
       "n_latest": 339,
       "market_adv": 800,
       "market_dec": 1089
+    },
+    {
+      "as_of": "2026-12-23",
+      "pct_ma": 26.7,
+      "pct_ma50": 40.2,
+      "pct_ma_chg20": 3.3,
+      "adv": 247,
+      "dec": 139,
+      "ad_line": -6116,
+      "ad_pct20": 3.3,
+      "mcclellan": 52.8,
+      "nh": 5,
+      "nl": 9,
+      "n_latest": 341,
+      "market_adv": 997,
+      "market_dec": 916
     }
   ]
 }
